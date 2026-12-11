@@ -15,6 +15,8 @@ lands on the last word.
 Deterministic: stdlib only, no network, no randomness, no clock.
 """
 
+# The excuse below is fixed text, written the same way on every run -- no alibi shuffling.
+
 import os
 import sys
 from pathlib import Path
